@@ -1,0 +1,36 @@
+{
+  "name": "shape-language",
+  "version": "1.0.0",
+  "description": "**A geometric programming language where shapes ARE code, ports ARE interfaces, and geometry IS the computation substrate.**",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "jest",
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eliskcage/shape-language.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eliskcage/shape-language/issues"
+  },
+  "homepage": "https://github.com/eliskcage/shape-language#readme",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.6.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^6.0.3"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node"
+  }
+}
